@@ -1,0 +1,10 @@
+# Comply with dataset redistribution policy: exclude raw and archived log files
+data/
+*.log
+*.tar.gz
+*.zip
+
+# Exclude Python cache and local IDE/environment directories
+__pycache__/
+.venv/
+.vscode/

@@ -1,0 +1,16 @@
+﻿Source,LineId,Date,Time,Pid,Level,Component,InstanceId,GroundTruth,Template
+Abnormal_Injected,1,2017-05-14,19:39:01.445,25746,INFO,nova.osapi_compute.wsgi.server,,Normal,"<*> ""GET <*> HTTP<*>"" status: <*> len: <*> time: <*>"
+Abnormal_Injected,2,2017-05-14,19:39:01.650,25746,INFO,nova.osapi_compute.wsgi.server,3edec1e4-9678-4a3a-a21b-a145a4ee5e61,Normal,"<*> ""GET <*><*> HTTP<*>"" status: <*> len: <*> time: <*>"
+Abnormal_Injected,3,2017-05-14,19:39:02.007,2931,INFO,nova.virt.libvirt.driver,3edec1e4-9678-4a3a-a21b-a145a4ee5e61,Normal,[instance: <*>] Creating image
+Abnormal_Injected,4,2017-05-14,19:39:02.924,25746,INFO,nova.osapi_compute.wsgi.server,,Normal,"<*> ""GET <*> HTTP<*>"" status: <*> len: <*> time: <*>"
+Abnormal_Injected,5,2017-05-14,19:39:03.166,2931,INFO,nova.compute.manager,2b590f10-49fd-4ec9-ae41-19596c2f4b25,Normal,[instance: <*>] VM Stopped (Lifecycle Event)
+Abnormal_Injected,6,2017-05-14,19:39:03.201,25746,INFO,nova.osapi_compute.wsgi.server,,Normal,"<*> ""GET <*> HTTP<*>"" status: <*> len: <*> time: <*>"
+Abnormal_Injected,7,2017-05-14,19:39:04.482,25746,INFO,nova.osapi_compute.wsgi.server,,Normal,"<*> ""GET <*> HTTP<*>"" status: <*> len: <*> time: <*>"
+Abnormal_Injected,8,2017-05-14,19:39:04.747,25746,INFO,nova.osapi_compute.wsgi.server,,Normal,"<*> ""GET <*> HTTP<*>"" status: <*> len: <*> time: <*>"
+Abnormal_Injected,9,2017-05-14,19:39:06.009,25746,INFO,nova.osapi_compute.wsgi.server,,Normal,"<*> ""GET <*> HTTP<*>"" status: <*> len: <*> time: <*>"
+Abnormal_Injected,10,2017-05-14,19:39:06.278,25746,INFO,nova.osapi_compute.wsgi.server,,Normal,"<*> ""GET <*> HTTP<*>"" status: <*> len: <*> time: <*>"
+Abnormal_Injected,11,2017-05-14,19:39:07.549,25746,INFO,nova.osapi_compute.wsgi.server,,Normal,"<*> ""GET <*> HTTP<*>"" status: <*> len: <*> time: <*>"
+Abnormal_Injected,12,2017-05-14,19:39:07.798,25746,INFO,nova.osapi_compute.wsgi.server,,Normal,"<*> ""GET <*> HTTP<*>"" status: <*> len: <*> time: <*>"
+Abnormal_Injected,13,2017-05-14,19:39:09.062,25746,INFO,nova.osapi_compute.wsgi.server,,Normal,"<*> ""GET <*> HTTP<*>"" status: <*> len: <*> time: <*>"
+Abnormal_Injected,14,2017-05-14,19:39:09.330,25746,INFO,nova.osapi_compute.wsgi.server,,Normal,"<*> ""GET <*> HTTP<*>"" status: <*> len: <*> time: <*>"
+Abnormal_Injected,15,2017-05-14,19:39:09.660,2931,WARNING,nova.compute.manager,,Normal,"While synchronizing instance power states, found <*> instances in the database and <*> instances on the hypervisor."

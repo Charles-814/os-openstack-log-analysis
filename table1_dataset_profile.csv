@@ -1,0 +1,4 @@
+﻿Source,FileName,RawLines,ParsedLines,UnmatchedLines,ParseRate(%)
+Abnormal_Injected,openstack_abnormal.log,18434,18434,0,100.00
+Normal_1,openstack_normal1.log,52312,52289,23,99.96
+Normal_2,openstack_normal2.log,137074,136913,161,99.88
